@@ -4,7 +4,7 @@ Mã học viên: B123612 · Đề: Product A · Bài nộp LAB-5
 
 ## Tổng quan
 
-- Nguồn: spec LAB-4 phiên bản 0.1.0, ngày 2026-12-29.
+- Nguồn: spec LAB-4 phiên bản 0.1.0, nộp ngày 2026-12-29.
 - `PREMISE.md`: không thay đổi so với LAB-4.
 - 12 epic, 67 issue. Trong đó 63 issue được chấm điểm và 4 issue cha chỉ để gom sub-issue. Tổng 373 SWP.
 - Tiến độ đang giả lập: **Sprint 3** (2027-03-15 đến 2027-03-28), chụp lúc hết ngày 2027-03-24.
@@ -16,6 +16,8 @@ Khách hàng, người làm và tiến độ đều là giả định cho bài t
 - Repo: https://github.com/hoangtd-3612/sakura-market-backlog
 - GitHub Project: https://github.com/users/hoangtd-3612/projects/1
 - Báo cáo SWP: [`swp-report/report.html`](swp-report/report.html) ([xem trực tiếp trên trình duyệt](https://htmlpreview.github.io/?https://github.com/hoangtd-3612/sakura-market-backlog/blob/main/swp-report/report.html))
+
+Đã mở thử repo, Project và báo cáo bằng cửa sổ ẩn danh, không đăng nhập, ngày 2026-12-29: xem được cả ba.
 
 ## Cấu trúc repo
 
